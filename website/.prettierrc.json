@@ -1,0 +1,12 @@
+{
+  "tabWidth": 2,
+  "printWidth": 130,
+  "overrides": [
+    {
+      "files": "*.css",
+      "options": {
+        "tabWidth": 4
+      }
+    }
+  ]
+}
